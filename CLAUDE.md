@@ -57,6 +57,9 @@ Piloto aplicado em `blog/tipos-de-tecido-para-mochilas.html` (estilos no `<style
   - Aviamentos: metal
   - Valores: 500 un R$ 57,15 | 2.000 un R$ 53,75
 
+## Fotos de produto (prompts de IA)
+- Padrão do catálogo (referência: tote mesh com rolltop): fundo branco puro, peça sozinha, vista frontal reta e centralizada, ocupando cerca de 85% da altura, luz suave e uniforme, sem sombra marcada, sem pessoas nem objetos, peça nova e sem amassados, formato 1:1.
+
 ## Skills
 - Mantidas de propósito: atendimento (`responder-lead`, `captar-clientes`, `analisar-edital`), SEO e texto (`seo*`, `schema`, `ai-seo`, `copywriting`, `copy-editing`, `link-building`), Instagram (`ig-*`) e design do site (`design-taste-frontend`, `frontend-design`).
 - `brandkit` (só um aviso de mudança), `cold-email` (repetia `captar-clientes`) e `directory-submissions` (repetia `link-building`) também foram removidas para encurtar a lista carregada em toda sessão.
