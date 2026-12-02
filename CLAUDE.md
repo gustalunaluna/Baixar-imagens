@@ -58,7 +58,8 @@ Piloto aplicado em `blog/tipos-de-tecido-para-mochilas.html` (estilos no `<style
   - Valores: 500 un R$ 57,15 | 2.000 un R$ 53,75
 
 ## Fotos de produto (prompts de IA)
-- Padrão do catálogo (referência: tote mesh com rolltop): fundo branco puro, peça sozinha, vista frontal reta e centralizada, ocupando cerca de 85% da altura, luz suave e uniforme, sem sombra marcada, sem pessoas nem objetos, peça nova e sem amassados, formato 1:1.
+- Padrão do catálogo (referência: tote mesh com rolltop): fundo branco puro, peça sozinha, vista frontal reta e centralizada, ocupando cerca de 85% da altura, luz suave e uniforme, sem sombra marcada, sem pessoas nem objetos, formato 1:1.
+- A peça deve manter o aspecto real do tecido: caimento natural, leves vincos e textura visível. Nada de peça rígida, lisa demais ou com cara de render digital. Limpa e sem manchas, mas não "certinha".
 
 ## Skills
 - Mantidas de propósito: atendimento (`responder-lead`, `captar-clientes`, `analisar-edital`), SEO e texto (`seo*`, `schema`, `ai-seo`, `copywriting`, `copy-editing`, `link-building`), Instagram (`ig-*`) e design do site (`design-taste-frontend`, `frontend-design`).
