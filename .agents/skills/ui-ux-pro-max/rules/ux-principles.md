@@ -24,7 +24,11 @@ Contato       → "Enviar mensagem"
 ## 3. Prova social antes do CTA principal
 
 Sempre colocar evidências de confiança **antes** de pedir uma ação:
-- Logos de marcas conhecidas (Flamengo, Vasco, Thug Nine, Bolovo)
+- Logos de marcas conhecidas (Bolovo, Disturb, Dubs, Coroa, Alfa)
+  - NÃO use o logo da Thug Nine: notificação extrajudicial THUGNINE/2251,
+    recebida em 23/11/2026, por uso indevido de marca. Removido do site.
+  - Logo de clube (Flamengo, Vasco, Fluminense) só com autorização escrita
+    de licenciamento: marca de clube tem o mesmo tipo de proteção.
 - Número de anos no mercado
 - Número de modelos produzidos
 - Depoimentos com foto + nome da marca
