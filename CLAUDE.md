@@ -47,7 +47,7 @@ Piloto aplicado em `blog/tipos-de-tecido-para-mochilas.html` (estilos no `<style
 
 ## Atendimento (respostas a leads)
 - Estilo do Gustavo: mensagens curtas, uma ideia por linha, uma pergunta por vez, espaço antes de "?", sem emoji, sem travessão.
-- Use a skill `responder-lead`. Nunca passe preço final nem prazo menor que o padrão: pedido mínimo 20 peças por modelo e cor nos modelos do catálogo e 100 peças para modelo novo (desenvolvimento), piloto em até 15 dias, produção cerca de 30 dias após a aprovação, 50% de entrada e 50% na entrega.
+- Use a skill `responder-lead`. Nunca passe preço final nem prazo menor que o padrão: pedido mínimo 20 peças por modelo e cor nos modelos do catálogo e 100 peças para modelo novo (desenvolvimento; pilotagem abatida em 50% na produção e em 100% a partir de 200 peças), piloto em até 15 dias, produção cerca de 30 dias após a aprovação, 50% de entrada e 50% na entrega.
 - Fornecedores, clientes e orçamentos ficam no Supabase (projeto `jltjhjasydsosstskkna`). Pode rodar SQL sem perguntar, mas pergunte antes de apagar dados.
 - Orçamento no app: campos diretos, sem conversa nem explicação de cálculo. Um dado por linha, no formato "Campo: valor". Exemplo:
   - Personalização: 2 silk 2 cores
