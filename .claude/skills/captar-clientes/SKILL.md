@@ -11,7 +11,7 @@ Objetivo: gerar conversas com empresas que compram bolsas/mochilas em volume e l
 
 - Fábrica em Guarulhos, escritório na Vila Carrão (SP). Site: lsconfex.com.br.
 - Pedido mínimo: **20 peças por modelo e cor** nos modelos do catálogo.
-- Modelo novo (desenvolvido sob medida ou a partir de referência do cliente): mínimo **100 peças**. Modelos já existentes no catálogo seguem com mínimo de 20 peças por modelo e cor.
+- Modelo novo (desenvolvido sob medida ou a partir de referência do cliente): mínimo **100 peças**. Modelos já existentes no catálogo seguem com mínimo de 20 peças por modelo e cor. Valor da pilotagem de modelo novo: 50% abatido na produção de 100 a 199 peças e 100% abatido a partir de 200 peças.
 - Piloto em até 15 dias; produção em até 25 dias úteis após aprovar o piloto.
 - Amostra/desenvolvimento: em média **R$ 600** (varia por modelo).
 - Faz marca própria (private label), modelo exclusivo a partir de referência e briefing, e brinde corporativo.

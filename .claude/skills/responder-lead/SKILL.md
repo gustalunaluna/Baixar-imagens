@@ -10,7 +10,7 @@ Antes de escrever, leia `PADRAO-ATENDIMENTO.md` na raiz do repositório (exemplo
 ## Fatos da LS (não invente outros)
 - Fábrica em Guarulhos, escritório na Vila Carrão (SP). Site lsconfex.com.br.
 - Mínimo **20 peças por modelo e cor** nos modelos do catálogo.
-- Modelo novo (desenvolvido sob medida ou a partir de referência do cliente): mínimo **100 peças**. Modelos já existentes no catálogo seguem com mínimo de 20 peças por modelo e cor.
+- Modelo novo (desenvolvido sob medida ou a partir de referência do cliente): mínimo **100 peças**. Modelos já existentes no catálogo seguem com mínimo de 20 peças por modelo e cor. Valor da pilotagem de modelo novo: 50% abatido na produção de 100 a 199 peças e 100% abatido a partir de 200 peças.
 - Peça piloto em **até 15 dias**; produção em **até 25 dias úteis** após aprovar a piloto.
 - Amostra/desenvolvimento: **em média R$ 600**, varia por modelo.
 - Private label, modelo exclusivo a partir de referência e briefing (sem desenho técnico), brindes.
