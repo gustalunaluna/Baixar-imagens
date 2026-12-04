@@ -10,7 +10,8 @@ Objetivo: gerar conversas com empresas que compram bolsas/mochilas em volume e l
 ## Fatos do negócio (não invente outros)
 
 - Fábrica em Guarulhos, escritório na Vila Carrão (SP). Site: lsconfex.com.br.
-- Pedido mínimo: **20 peças por modelo e cor**.
+- Pedido mínimo: **20 peças por modelo e cor** nos modelos do catálogo.
+- Modelo novo (desenvolvido sob medida ou a partir de referência do cliente): mínimo **100 peças**. Modelos já existentes no catálogo seguem com mínimo de 20 peças por modelo e cor.
 - Piloto em até 15 dias; produção em até 25 dias úteis após aprovar o piloto.
 - Amostra/desenvolvimento: em média **R$ 600** (varia por modelo).
 - Faz marca própria (private label), modelo exclusivo a partir de referência e briefing, e brinde corporativo.
@@ -29,7 +30,7 @@ Objetivo: gerar conversas com empresas que compram bolsas/mochilas em volume e l
 
 Sinais de compra: marca lançando coleção, evento marcado, perfil com loja online e sem acessórios, post pedindo fornecedor, licitação aberta, cliente que já comprou brinde antes.
 
-Descartar: quem quer menos de 20 peças, couro/PU, preço de importado chinês, prazo menor que 15 dias.
+Descartar: quem quer menos de 20 peças (ou menos de 100 em modelo novo), couro/PU, preço de importado chinês, prazo menor que 15 dias.
 
 ## Fluxo de trabalho
 
