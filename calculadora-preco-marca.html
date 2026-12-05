@@ -368,7 +368,7 @@
       if(p.value>1e7) return {err:'Quantidade acima do limite da calculadora.'};
       return {v:p.value};
     }
-    var DASH='—';
+    var DASH='-';
     function show(id,t){$(id).textContent=t;}
     function calc(){
       var c=readMoney('custo','custo'), p=readMoney('preco','preço de venda'), q=readQtd();
