@@ -67,7 +67,7 @@
   <link rel="preload" as="image" href="imagens/hero-catalogo-floresta-ls-confeccoes.webp" imagesrcset="imagens/m/800/hero-catalogo-floresta-ls-confeccoes.webp 800w, imagens/hero-catalogo-floresta-ls-confeccoes.webp 1170w, imagens/hero-catalogo-floresta-ls-confeccoes-1800.webp 1800w, imagens/hero-catalogo-floresta-ls-confeccoes-2340.webp 2340w" imagesizes="100vw" fetchpriority="high">
   <link rel="preload" href="/fonts/barlow-condensed-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/style.css?v=20261112">
+  <link rel="stylesheet" href="css/style.css?v=20261209">
 
   <!-- ── Structured Data: BreadcrumbList ── -->
   <script type="application/ld+json">
@@ -943,19 +943,18 @@
 
       <!-- Filter Bar -->
       <div class="filter-bar" role="group" aria-label="Filtrar por categoria">
-        <button class="filter-btn active" data-filter="all" aria-label="Todas as categorias">Todas</button>
-        <button class="filter-btn" data-filter="pochetes" aria-label="Filtrar: Pochetes">Pochetes</button>
-        <button class="filter-btn" data-filter="mochilas" aria-label="Filtrar: Mochilas">Mochilas</button>
-        <button class="filter-btn" data-filter="shoulder" aria-label="Filtrar: Shoulder Bag">Shoulder Bag</button>
-        <button class="filter-btn" data-filter="slingbag" aria-label="Filtrar: Sling Bag">Sling Bag</button>
-        <button class="filter-btn" data-filter="tote" aria-label="Filtrar: Tote Bag">Tote Bag</button>
-        <button class="filter-btn" data-filter="ecobag" aria-label="Filtrar: Eco Bag">Eco Bag</button>
-        <button class="filter-btn" data-filter="termicas" aria-label="Filtrar: Térmicas">Térmicas</button>
-        <button class="filter-btn" data-filter="mala" aria-label="Filtrar: Malas">Malas</button>
-        <button class="filter-btn" data-filter="bolsas" aria-label="Filtrar: Bolsas">Bolsas</button>
-        <button class="filter-btn" data-filter="esportivo" aria-label="Filtrar: Esportivo">Esportivo</button>
-        <button class="filter-btn" data-filter="maternidade" aria-label="Filtrar: Maternidade">Maternidade</button>
-        <button class="filter-btn" data-filter="outros" aria-label="Filtrar: Outros produtos">Outros</button>
+        <a class="filter-btn active" href="/produtos" aria-current="page">Todas</a>
+        <a class="filter-btn" href="/produtos/pochetes">Pochetes</a>
+        <a class="filter-btn" href="/produtos/mochilas">Mochilas</a>
+        <a class="filter-btn" href="/produtos/shoulder-bag">Shoulder Bag</a>
+        <a class="filter-btn" href="/produtos/sling-bag">Sling Bag</a>
+        <a class="filter-btn" href="/produtos/tote-bag">Tote Bag</a>
+        <a class="filter-btn" href="/produtos/ecobags">Eco Bag</a>
+        <a class="filter-btn" href="/produtos/bolsas-termicas">Térmicas</a>
+        <a class="filter-btn" href="/produtos/bolsas-de-viagem">Malas</a>
+        <a class="filter-btn" href="/produtos/bolsas">Bolsas</a>
+        <a class="filter-btn" href="/produtos/bolsas-fitness">Esportivo</a>
+        <a class="filter-btn" href="/produtos/maternidade">Maternidade</a>
       </div>
       <p id="catalog-status" class="sr-only" role="status"></p>
 
@@ -3123,7 +3122,7 @@
     </button>
   </div>
 
-  <script src="js/main.js?v=20261112"></script>
+  <script src="js/main.js?v=20261209"></script>
   <!-- GA4 carrega sempre na 1ª interação ou após 2,5s Meta Pixel também, sem banner de cookies. -->
   <script>
   (function(){

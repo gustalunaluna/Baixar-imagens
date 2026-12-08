@@ -93,11 +93,11 @@
  observer.observe(el);
  });
  }
- const filterBtns = document.querySelectorAll('.filter-btn');
+ const filterBtns = document.querySelectorAll('button.filter-btn');
  const catalogCards = document.querySelectorAll('.catalog-product-card');
  const catalogGrid = document.querySelector('.catalog-grid');
  const pager = document.getElementById('catalog-pagination');
- if (filterBtns.length && catalogCards.length && catalogGrid) {
+ if (catalogCards.length && catalogGrid) {
  var PER_PAGE = 30;
  var currentCategory = 'all';
  var currentPage = 1;
