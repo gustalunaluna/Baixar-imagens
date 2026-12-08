@@ -23,17 +23,17 @@
 - [Brindes corporativos personalizados](https://www.lsconfex.com.br/brindes): Ecobags, mochilas, pochetes, necessaires e kits com a marca da empresa, para eventos, clientes e equipes, a partir de 20 peças por modelo e cor.
 
 ## Produtos e serviços
-- [Fabricante de mochilas personalizadas](https://www.lsconfex.com.br/fabricante-de-mochilas-personalizadas): Mochilas urbanas, executivas e esportivas com a sua marca, fabricadas em Guarulhos (SP), a partir de 20 peças por modelo e cor.
-- [Fabricante de bolsas personalizadas](https://www.lsconfex.com.br/fabricante-de-bolsas-personalizadas): Tote, shoulder e crossbody com a sua marca, a partir de 20 peças por modelo e cor.
-- [Ecobags personalizadas no atacado](https://www.lsconfex.com.br/ecobags-personalizadas): Ecobags de algodão cru e lona com a sua marca, para brindes e varejo, a partir de 20 peças por modelo e cor.
-- [Pochetes personalizadas no atacado](https://www.lsconfex.com.br/pochetes-personalizadas): Pochetes com a sua marca para streetwear, eventos e brindes, a partir de 20 peças por modelo e cor.
-- [Necessaires e estojos personalizados](https://www.lsconfex.com.br/necessaires-personalizadas): Necessaires e estojos em nylon, poliéster e cotelê com a sua marca, para brindes e varejo, a partir de 20 peças por modelo e cor.
-- [Bolsas térmicas personalizadas](https://www.lsconfex.com.br/bolsas-termicas-personalizadas): Cooler bags e bolsas para marmita com a sua marca, a partir de 20 peças por modelo e cor.
-- [Bolsas fitness e de academia](https://www.lsconfex.com.br/bolsas-fitness-academia): Gym bags e bolsas com compartimento para marmita, com a sua marca, a partir de 20 peças por modelo e cor.
-- [Bolsas streetwear personalizadas](https://www.lsconfex.com.br/bolsas-streetwear-personalizadas): Shoulder bag, crossbody, sling, pochete e mochila urbana com a marca da sua label, a partir de 20 peças por modelo e cor.
-- [Bolsas e malas de viagem personalizadas](https://www.lsconfex.com.br/bolsas-de-viagem): Bolsas de viagem com a sua marca em tamanhos diversos, a partir de 20 peças por modelo e cor.
-- [Malotes personalizados para documentos](https://www.lsconfex.com.br/malotes-personalizados): Malotes para documentos e malotes corporativos em tecido com a sua marca, a partir de 20 peças por modelo e cor.
-- [Pastas executivas personalizadas](https://www.lsconfex.com.br/pastas-executivas): Pastas para notebook e macbook em nylon, poliéster e lona com a sua marca, a partir de 20 peças por modelo e cor.
+- [Fabricante de mochilas personalizadas](https://www.lsconfex.com.br/produtos/mochilas): Mochilas urbanas, executivas e esportivas com a sua marca, fabricadas em Guarulhos (SP), a partir de 20 peças por modelo e cor.
+- [Fabricante de bolsas personalizadas](https://www.lsconfex.com.br/produtos/bolsas): Tote, shoulder e crossbody com a sua marca, a partir de 20 peças por modelo e cor.
+- [Ecobags personalizadas no atacado](https://www.lsconfex.com.br/produtos/ecobags): Ecobags de algodão cru e lona com a sua marca, para brindes e varejo, a partir de 20 peças por modelo e cor.
+- [Pochetes personalizadas no atacado](https://www.lsconfex.com.br/produtos/pochetes): Pochetes com a sua marca para streetwear, eventos e brindes, a partir de 20 peças por modelo e cor.
+- [Necessaires e estojos personalizados](https://www.lsconfex.com.br/produtos/necessaires): Necessaires e estojos em nylon, poliéster e cotelê com a sua marca, para brindes e varejo, a partir de 20 peças por modelo e cor.
+- [Bolsas térmicas personalizadas](https://www.lsconfex.com.br/produtos/bolsas-termicas): Cooler bags e bolsas para marmita com a sua marca, a partir de 20 peças por modelo e cor.
+- [Bolsas fitness e de academia](https://www.lsconfex.com.br/produtos/bolsas-fitness): Gym bags e bolsas com compartimento para marmita, com a sua marca, a partir de 20 peças por modelo e cor.
+- [Bolsas streetwear personalizadas](https://www.lsconfex.com.br/produtos/bolsas-streetwear): Shoulder bag, crossbody, sling, pochete e mochila urbana com a marca da sua label, a partir de 20 peças por modelo e cor.
+- [Bolsas e malas de viagem personalizadas](https://www.lsconfex.com.br/produtos/bolsas-de-viagem): Bolsas de viagem com a sua marca em tamanhos diversos, a partir de 20 peças por modelo e cor.
+- [Malotes personalizados para documentos](https://www.lsconfex.com.br/produtos/malotes): Malotes para documentos e malotes corporativos em tecido com a sua marca, a partir de 20 peças por modelo e cor.
+- [Pastas executivas personalizadas](https://www.lsconfex.com.br/produtos/pastas-executivas): Pastas para notebook e macbook em nylon, poliéster e lona com a sua marca, a partir de 20 peças por modelo e cor.
 - [Private label de bolsas e mochilas](https://www.lsconfex.com.br/private-label): Você cria a marca e a LS Confecções desenvolve e produz bolsas, mochilas e acessórios com a sua identidade, a partir de 20 peças por modelo e cor.
 
 ## Ferramentas
@@ -3175,7 +3175,7 @@ Desenvolver minha peça-piloto
 
 
 ## Bolsas Streetwear Personalizadas para Marcas | LS Confecções
-URL: https://www.lsconfex.com.br/bolsas-streetwear-personalizadas
+URL: https://www.lsconfex.com.br/produtos/bolsas-streetwear
 
 ## Fabricante de bolsas streetwear personalizadas
 
@@ -3249,7 +3249,7 @@ Falar com o comercial
 
 
 ## Fabricante de Mochilas Personalizadas | LS Confecções
-URL: https://www.lsconfex.com.br/fabricante-de-mochilas-personalizadas
+URL: https://www.lsconfex.com.br/produtos/mochilas
 
 ## Fabricante de mochilas personalizadas com a sua logo
 
@@ -3349,7 +3349,7 @@ Falar com o comercial
 
 
 ## Fabricante de Bolsas Personalizadas com Logo | LS Confecções
-URL: https://www.lsconfex.com.br/fabricante-de-bolsas-personalizadas
+URL: https://www.lsconfex.com.br/produtos/bolsas
 
 ## Fabricante de bolsas personalizadas com a sua marca
 
@@ -3491,7 +3491,7 @@ Falar com o comercial
 
 
 ## Ecobags Personalizadas no Atacado | LS Confecções
-URL: https://www.lsconfex.com.br/ecobags-personalizadas
+URL: https://www.lsconfex.com.br/produtos/ecobags
 
 ## Ecobags personalizadas no atacado
 
@@ -3565,7 +3565,7 @@ Falar com o comercial
 
 
 ## Pochetes Personalizadas no Atacado | LS Confecções
-URL: https://www.lsconfex.com.br/pochetes-personalizadas
+URL: https://www.lsconfex.com.br/produtos/pochetes
 
 ## Pochetes personalizadas no atacado
 
@@ -3777,7 +3777,7 @@ Falar com o comercial
 
 
 ## Bolsas Térmicas Personalizadas no Atacado | LS Confecções
-URL: https://www.lsconfex.com.br/bolsas-termicas-personalizadas
+URL: https://www.lsconfex.com.br/produtos/bolsas-termicas
 
 ## Bolsas térmicas personalizadas no atacado
 
@@ -3853,7 +3853,7 @@ Falar com o comercial
 
 
 ## Fábrica de Necessaire Personalizada em SP | LS Confecções
-URL: https://www.lsconfex.com.br/necessaires-personalizadas
+URL: https://www.lsconfex.com.br/produtos/necessaires
 
 ## Necessaires e estojos personalizados
 
@@ -3949,7 +3949,7 @@ Falar com o comercial
 
 
 ## Malotes Personalizados para Documentos | LS Confecções
-URL: https://www.lsconfex.com.br/malotes-personalizados
+URL: https://www.lsconfex.com.br/produtos/malotes
 
 ## Malotes personalizados para documentos
 
@@ -4027,7 +4027,7 @@ Falar com o comercial
 
 
 ## Pastas Executivas Personalizadas | LS Confecções
-URL: https://www.lsconfex.com.br/pastas-executivas
+URL: https://www.lsconfex.com.br/produtos/pastas-executivas
 
 ## Pastas executivas personalizadas
 
@@ -4101,7 +4101,7 @@ Falar com o comercial
 
 
 ## Bolsas Fitness e de Academia Personalizadas | LS Confecções
-URL: https://www.lsconfex.com.br/bolsas-fitness-academia
+URL: https://www.lsconfex.com.br/produtos/bolsas-fitness
 
 ## Bolsas fitness e de academia personalizadas
 
@@ -4203,7 +4203,7 @@ Falar com o comercial
 
 
 ## Bolsa de Viagem Personalizada com sua Marca | LS Confecções
-URL: https://www.lsconfex.com.br/bolsas-de-viagem
+URL: https://www.lsconfex.com.br/produtos/bolsas-de-viagem
 
 ## Bolsas e malas de viagem personalizadas
 

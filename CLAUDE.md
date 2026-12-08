@@ -12,7 +12,7 @@ Site estático (HTML/CSS/JS) em lsconfex.com.br, hospedado na Vercel. Fábrica d
 ## Mapa do site
 HTML estático sem template: cabeçalho, rodapé e botão de WhatsApp (`wa.me/5511999370418`) se repetem em cada página. Mudança neles = editar as 24 páginas da raiz e as 20 do blog. URLs saem sem `.html` (`vercel.json`).
 - Home e institucionais: `index.html`, `sobre.html`, `produtos.html` (catálogo), `private-label.html`, `brindes.html`, `blog.html`, `mapa-do-site.html`, `sitemap.xml`, `robots.txt`, `llms.txt`.
-- Páginas de produto (SEO): `fabricante-de-bolsas-personalizadas`, `fabricante-de-mochilas-personalizadas`, `bolsas-termicas-personalizadas`, `ecobags-personalizadas`, `necessaires-personalizadas`, `pochetes-personalizadas`, `malotes-personalizados`, `pastas-executivas`, `bolsas-de-viagem`, `bolsas-fitness-academia`, `bolsas-streetwear-personalizadas` (todas `.html` na raiz).
+- Páginas de produto (SEO), em `produtos/` (URL `/produtos/NOME`): `bolsas`, `mochilas`, `bolsas-termicas`, `ecobags`, `necessaires`, `pochetes`, `malotes`, `pastas-executivas`, `bolsas-de-viagem`, `bolsas-fitness`, `bolsas-streetwear`. As URLs antigas (ex. `/fabricante-de-mochilas-personalizadas`) redirecionam 301 pelo `vercel.json`. Nessas páginas, caminhos de CSS, JS e imagens são absolutos (`/css/...`), porque estão em subpasta.
 - Ferramentas: `calculadora-preco-marca.html`, `calculadora-orcamento-brindes.html`.
 - Sistema: `obrigado.html` (passagem para o WhatsApp, dispara o Lead), `404.html`, `politica-de-privacidade.html`, `termos-de-uso.html`.
 - Blog: `blog/*.html` (20 artigos); capas em `imagens/og/`.

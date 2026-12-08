@@ -3,6 +3,61 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/fabricante-de-mochilas-personalizadas(\\.html)?",
+      "destination": "/produtos/mochilas",
+      "permanent": true
+    },
+    {
+      "source": "/fabricante-de-bolsas-personalizadas(\\.html)?",
+      "destination": "/produtos/bolsas",
+      "permanent": true
+    },
+    {
+      "source": "/bolsas-termicas-personalizadas(\\.html)?",
+      "destination": "/produtos/bolsas-termicas",
+      "permanent": true
+    },
+    {
+      "source": "/ecobags-personalizadas(\\.html)?",
+      "destination": "/produtos/ecobags",
+      "permanent": true
+    },
+    {
+      "source": "/necessaires-personalizadas(\\.html)?",
+      "destination": "/produtos/necessaires",
+      "permanent": true
+    },
+    {
+      "source": "/pochetes-personalizadas(\\.html)?",
+      "destination": "/produtos/pochetes",
+      "permanent": true
+    },
+    {
+      "source": "/malotes-personalizados(\\.html)?",
+      "destination": "/produtos/malotes",
+      "permanent": true
+    },
+    {
+      "source": "/pastas-executivas(\\.html)?",
+      "destination": "/produtos/pastas-executivas",
+      "permanent": true
+    },
+    {
+      "source": "/bolsas-de-viagem(\\.html)?",
+      "destination": "/produtos/bolsas-de-viagem",
+      "permanent": true
+    },
+    {
+      "source": "/bolsas-fitness-academia(\\.html)?",
+      "destination": "/produtos/bolsas-fitness",
+      "permanent": true
+    },
+    {
+      "source": "/bolsas-streetwear-personalizadas(\\.html)?",
+      "destination": "/produtos/bolsas-streetwear",
+      "permanent": true
+    },
+    {
       "source": "/index.html",
       "destination": "/",
       "permanent": true
