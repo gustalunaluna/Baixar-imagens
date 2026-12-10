@@ -8,6 +8,7 @@ Site estático (HTML/CSS/JS) em lsconfex.com.br, hospedado na Vercel. Fábrica d
 - Commit com autor `noreply@anthropic.com` (e-mail válido; a Vercel já bloqueou um commit com e-mail errado) e termine a mensagem com as linhas de atribuição do ambiente.
 - PNG na raiz é ignorado pelo `.gitignore`: use `git add -f`.
 - `.vercelignore` exclui `.claude/`, `*.md`, `tests/` e `scripts/` do deploy.
+- IndexNow: chave em `/a6bc609c753adebba2ecb7ca07eba440.txt` (raiz). Depois de publicar, rode `bash scripts/indexnow.sh` para avisar o Bing e parceiros. O Google não usa IndexNow (reenviar o sitemap no Search Console).
 
 ## Mapa do site
 HTML estático sem template: cabeçalho, rodapé e botão de WhatsApp (`wa.me/5511999370418`) se repetem em cada página. Mudança neles = editar as 24 páginas da raiz e as 20 do blog. URLs saem sem `.html` (`vercel.json`).
