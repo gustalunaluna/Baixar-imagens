@@ -251,7 +251,7 @@
     }
   </style>
   <script>
-    try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('intro-cat');setTimeout(function(){document.documentElement.classList.remove('intro-cat')},5500)}}catch(e){}
+    try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!sessionStorage.getItem('intro-cat-visto')){sessionStorage.setItem('intro-cat-visto','1');document.documentElement.classList.add('intro-cat');setTimeout(function(){document.documentElement.classList.remove('intro-cat')},5500)}}catch(e){}
   </script>
 </head>
 <body>
